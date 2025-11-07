@@ -44,7 +44,7 @@ const HomePage = () => {
       {isRateLimited && <RateLimitedUI />}
 
       <div className='max-w-7xl mx-auto p-4 mt-6'>
-        {true && <div className='text-center text-primary py-10'>Loading notes...</div>}
+        {loading && <div className='text-center text-primary py-10'>Loading notes...</div>}
 
         {notes.length === 0  &&!isRateLimited && <NotesNotFound /> }
 
